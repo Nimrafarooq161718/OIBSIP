@@ -1,0 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    color: #172033;
+}
+
+.page {
+    min-height: 100vh;
+    padding: 60px 20px;
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(99, 102, 241, 0.18),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 90%,
+            rgba(14, 165, 233, 0.15),
+            transparent 30%
+        ),
+        #f8fafc;
+}
+
+.converter-container {
+    width: min(850px, 100%);
+    margin: auto;
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
+.logo span {
+    color: #6366f1;
+}
+
+.header p {
+    color: #64748b;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+
+/* ================= CARD ================= */
+
+.converter-card {
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #e2e8f0;
+    border-radius: 25px;
+    padding: 45px;
+    box-shadow: 0 25px 70px rgba(15, 23, 42, 0.1);
+}
+
+.card-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+.eyebrow {
+    color: #6366f1;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.card-heading h1 {
+    font-size: clamp(32px, 5vw, 50px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+
+.card-heading h1 span {
+    color: #6366f1;
+}
+
+.card-heading > p:last-child {
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* ================= INPUT ================= */
+
+.input-section {
+    margin-bottom: 22px;
+}
+
+.input-section label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 15px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: #f8fafc;
+    color: #172033;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.error-message {
+    display: block;
+    min-height: 18px;
+    margin-top: 7px;
+    color: #dc2626;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* ================= BUTTON ================= */
+
+.convert-button {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+    background: #6366f1;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.convert-button:hover {
+    background: #4f46e5;
+    transform: translateY(-2px);
+}
+
+
+/* ================= RESULTS ================= */
+
+.results {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.result-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    background: #f8fafc;
+}
+
+.result-icon {
+    min-width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #eef2ff;
+    color: #6366f1;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.result-card span {
+    display: block;
+    color: #64748b;
+    font-size: 11px;
+    margin-bottom: 4px;
+}
+
+.result-card strong {
+    display: block;
+    font-size: 18px;
+}
+
+
+/* ================= INFO ================= */
+
+.info-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 12px;
+    background: #eef2ff;
+}
+
+.info-message span {
+    font-size: 18px;
+}
+
+.info-message p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 700px) {
+
+    .page {
+        padding: 35px 15px;
+    }
+
+    .converter-card {
+        padding: 30px 20px;
+    }
+
+    .results {
+        grid-template-columns: 1fr;
+    }
+
+    .result-card {
+        padding: 16px;
+    }
+
+    .card-heading h1 {
+        font-size: 34px;
+    }
+}
